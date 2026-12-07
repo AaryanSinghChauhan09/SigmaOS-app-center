@@ -12,7 +12,9 @@ pub struct AppCenterCatalog {
 }
 
 impl AppCenterCatalog {
-    pub fn new() -> Self { Self::default() }
+    pub fn new() -> Self {
+        Self::default()
+    }
     pub fn register(&mut self, id: &str, name: &str, perms: Vec<&str>) {
         self.apps.push(AppListing {
             app_id: id.to_string(),
@@ -20,7 +22,9 @@ impl AppCenterCatalog {
             required_permissions: perms.into_iter().map(String::from).collect(),
         });
     }
-    pub fn count(&self) -> usize { self.apps.len() }
+    pub fn count(&self) -> usize {
+        self.apps.len()
+    }
 }
 
 #[cfg(test)]
@@ -29,11 +33,14 @@ mod tests {
     #[test]
     fn test_app_center_registration() {
         let mut catalog = AppCenterCatalog::new();
-        catalog.register("io.elementary.code", "Code Editor", vec!["filesystem.readwrite"]);
+        catalog.register(
+            "io.elementary.code",
+            "Code Editor",
+            vec!["filesystem.readwrite"],
+        );
         assert_eq!(catalog.count(), 1);
     }
 }
-
 
 impl AppCenterCatalog {
     pub fn find_by_id(&self, id: &str) -> Option<&AppListing> {
