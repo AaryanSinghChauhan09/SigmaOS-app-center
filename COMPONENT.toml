@@ -14,3 +14,9 @@ depends_on = []
 status = "Implemented"
 test_evidence = "Compiles and passes AAA unit tests"
 next_milestone = "Hardware and runtime integration"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-app-store2"
+date = "2026-12-08"
+note = "Suite-14 constituent; consolidated into SigmaOS-app-store2 (repo archived, reversible)."
