@@ -1,6 +1,6 @@
 ---
 name: sigmaos-app-center-maintenance
-description: Maintain SigmaOS-app-center (system): SigmaOS Curated Application Discovery & Store GUI
+description: "Maintain SigmaOS-app-center (system): SigmaOS Curated Application Discovery & Store GUI"
 ---
 
 # SigmaOS-app-center Maintenance & Parity Skill
