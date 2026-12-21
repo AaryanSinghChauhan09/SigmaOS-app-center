@@ -6,6 +6,12 @@
 - **Tests:** none detected
 - **Provides:** `app-center-client`, `privacy-permission-badge`, `sandboxed-store`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-app-store2`
+
+Suite-14 constituent; consolidated into SigmaOS-app-store2 (repo archived, reversible).
+
 ## Next milestone
 
 Hardware and runtime integration
