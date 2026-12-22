@@ -3,7 +3,7 @@ name = "SigmaOS-app-center"
 tier = 3
 stability = "scaffold"
 language = "rust"
-description = "SigmaOS Curated Application Discovery & Store GUI"
+description = "Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI"
 upstream = ["https://github.com/elementary/appcenter"]
 
 [contract]

@@ -1,6 +1,6 @@
 # SigmaOS-app-center
 
-- **Description:** SigmaOS Curated Application Discovery & Store GUI
+- **Description:** Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~106 non-empty LOC
 - **Tests:** none detected

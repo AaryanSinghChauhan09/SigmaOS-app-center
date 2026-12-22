@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Curated Application Discovery & Store GUI
+- **Description:** Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-app-center` · Version `0.1.0` · Kind `app_store` · Category `Applications`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

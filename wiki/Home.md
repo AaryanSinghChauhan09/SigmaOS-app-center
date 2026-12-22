@@ -4,7 +4,7 @@ SigmaOS Curated Application Discovery & Store GUI
 
 ## Overview
 
-`SigmaOS-app-center` — SigmaOS Curated Application Discovery & Store GUI. It follows the fleet-wide
+`SigmaOS-app-center` — Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

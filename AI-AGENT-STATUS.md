@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-app-center
-- **Description:** SigmaOS Curated Application Discovery & Store GUI
+- **Description:** Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI
 - **Implementation:** Rust — 1 source file(s), ~106 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
