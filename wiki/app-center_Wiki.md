@@ -4,7 +4,7 @@ SigmaOS Curated Application Discovery & Store GUI
 
 ## Component contract
 
-- **Provides:** app-center-client, privacy-permission-badge, sandboxed-store
+- **Provides:** `app-center-client`, `privacy-permission-badge`, `sandboxed-store`
 - **Maturity:** Implemented
 - **Language:** rust
 
