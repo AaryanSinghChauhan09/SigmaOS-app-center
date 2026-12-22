@@ -3,7 +3,7 @@ name = "sigmaos_app_center"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Curated application store with privacy permission indicators, Flatpak sandboxing, and updates"
+description = "Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI"
 
 [lib]
 name = "sigmaos_app_center"
