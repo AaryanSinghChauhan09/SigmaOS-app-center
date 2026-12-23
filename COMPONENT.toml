@@ -4,6 +4,7 @@ tier = 3
 stability = "scaffold"
 language = "rust"
 description = "Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI"
+license = "GPL-3.0-or-later"
 upstream = ["https://github.com/elementary/appcenter"]
 
 [contract]
